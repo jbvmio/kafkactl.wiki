@@ -2,6 +2,7 @@
 
 ### **Searching for Groups:**
 * **Listing all Groups:**
+
 Running "kafkactl groups" without any other arguments will return all groups found.
 ```
 # > kafkactl groups
@@ -18,7 +19,7 @@ consumer   kafkaconsumer02            atl-dc-kafka03.jbvm.io:9092/3
 
 * **Quick Search:**
 ```
-⎈ PS .../tmpDir/tempWork > kafkactl groups myConsumerGroup
+# > kafkactl groups myConsumerGroup
 
 GROUPTYPE  GROUP            COORDINATOR
 consumer   myConsumerGroup  atl-dc-kafka03.jbvm.io:9092/4
@@ -27,7 +28,7 @@ consumer   myConsumerGroup  atl-dc-kafka03.jbvm.io:9092/4
 
 * **Search by Group and Topic / Get More Group Details / Lag:**
 ```
-⎈ PS .../tmpDir/tempWork > kafkactl groups myConsumerGroup -t my.target.topic --lag
+# > kafkactl groups myConsumerGroup -t my.target.topic --lag
 
 GROUP               TOPIC            PART  MEMBER                       OFFSET  LAG
 myConsumerGroup     my.target.topic  4     myConsumerGroup-47747-7ovmv  161747  0
@@ -72,7 +73,6 @@ myConsumerGroup   my.target.topic  8     myConsumerGroup-47747-losdh7
 
 * **Search Groups by Client ID:**
 ```
-# > kafkactl groups -t my.target.topic
 # > kafkactl groups -i myConsumerGroup-47747-sov5gs --lag
 
 GROUP            TOPIC            PART  MEMBER                        OFFSET  LAG
