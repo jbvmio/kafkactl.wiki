@@ -12,7 +12,7 @@ consumer   kafkaconsumer01            atl-dc-kafka01.jbvm.io:9092/3
 consumer   myConsumerGroup            atl-dc-kafka03.jbvm.io:9092/4
 consumer   kafkaGrp                   atl-dc-kafka02.jbvm.io:9092/4
 consumer   console-consumer-slkj12    atl-dc-kafka01.jbvm.io:9092/3
-consumer   kafkactlGroup              atl-dc-kafka05.jbvm.io:9092/4
+consumer   emitterGroupDev            atl-dc-kafka05.jbvm.io:9092/4
 consumer   kafkaconsumer02            atl-dc-kafka03.jbvm.io:9092/3
 
 ```
