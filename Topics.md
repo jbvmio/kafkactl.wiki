@@ -1,14 +1,14 @@
 # kafkactl Topic Mgmt:
 
 ### **Create a Topic with 1 Partition and a Replication Factor of 1:**
-* Create the Topic:
+* **Create the Topic:**
 ```
 # > kafkactl admin create -t my.target.topic -p 1 -r 1
 
 Successfully created topic my.target.topic
 
 ```
-* Show the Topic Metadata or Details:
+* **Show the Topic Metadata or Details:**
 ```
 # > kafkactl topic my.target.topic -m
 
@@ -102,7 +102,7 @@ my.target.topic  14    0       1       [1 3 5]   [1 5 3]  []
 ```
 
 ### **Deleting a Topic:**
-* **There will be no confirmation or warnings when deleting a topic!:**
+* **There will be no confirmation or warnings when deleting a topic!**
 ```
 > kafkactl admin delete -t my.target.topic
 
