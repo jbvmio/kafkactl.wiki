@@ -85,4 +85,4 @@ Cluster: (Kafka: v1.1)
 ## More
 - [Home](https://github.com/jbvmio/kafkactl/wiki/Home)
 - [Topics](https://github.com/jbvmio/kafkactl/wiki/Topics)
-
+- [Groups](https://github.com/jbvmio/kafkactl/wiki/Groups)
