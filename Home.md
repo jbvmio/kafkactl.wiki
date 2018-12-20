@@ -1,4 +1,4 @@
-# kafkactl:
+# kafkactl
 
 ### Quickstart:
 * Download the [latest](https://github.com/jbvmio/kafkactl/releases) kafkactl tool and extract to a $PATH directory.
