@@ -83,6 +83,7 @@ Cluster: (Kafka: v1.1)
 (*)Controller
 ```
 ## More
-- [Home](https://github.com/jbvmio/kafkactl/wiki/Home)
-- [Topics](https://github.com/jbvmio/kafkactl/wiki/Topics)
+- [Examples](https://github.com/jbvmio/kafkactl/wiki/Examples)
 - [Groups](https://github.com/jbvmio/kafkactl/wiki/Groups)
+- [Topics](https://github.com/jbvmio/kafkactl/wiki/Topics)
+
