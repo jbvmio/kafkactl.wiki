@@ -15,6 +15,7 @@ testtopic  4     0       2       [2]       [2]   []
 ```
 
 * **Using Stdin:**
+
 **Send to Partitions 1 and 4:**
 ```
 # > echo 'Friday, December 21, 2018 10:33:07 AM' | kafkactl send -t testtopic -p "1,4"
@@ -47,6 +48,7 @@ Friday, December 21, 2018 10:33:07 AM
 ```
 
 * **Using cmdline Arguments**
+
 **Send Key and Value to All Partitions:**
 ```
 # > kafkactl send --topic testtopic --key myKey --message myMessageHere --allparts
