@@ -121,5 +121,6 @@ Cluster: (Kafka: v1.1)
 ## More
 - [Examples](https://github.com/jbvmio/kafkactl/wiki/Examples)
 - [Groups](https://github.com/jbvmio/kafkactl/wiki/Groups)
+- [Producing](https://github.com/jbvmio/kafkactl/wiki/Producing)
 - [Topics](https://github.com/jbvmio/kafkactl/wiki/Topics)
 
