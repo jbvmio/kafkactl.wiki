@@ -73,6 +73,7 @@ myMessageHere
 ```
 
 * **Using a Console Producer**
+
 **Launch a Console Producer by specifying no --message Arguments or Stdin:**
 ```
 > kafkactl send --topic testtopic
