@@ -123,4 +123,5 @@ Cluster: (Kafka: v1.1)
 - [Groups](https://github.com/jbvmio/kafkactl/wiki/Groups)
 - [Producing](https://github.com/jbvmio/kafkactl/wiki/Producing)
 - [Topics](https://github.com/jbvmio/kafkactl/wiki/Topics)
+- [Topic Rebalance](https://github.com/jbvmio/kafkactl/wiki/TopicRebalance)
 
