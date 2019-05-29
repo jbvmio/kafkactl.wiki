@@ -1,4 +1,4 @@
-# kafkactl - Rebalancing Topics after Cluster Expansion:
+# Rebalancing Topics after Cluster Expansion:
 
 ### **Rebalancing a topic from a 5 node cluster to a 9 node cluster:**
 
