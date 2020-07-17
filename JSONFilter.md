@@ -23,7 +23,7 @@ The --json-filter flag can be used to filter a stream of JSON encoded messages. 
 ```
 We'll create and load a topic with multiple messages with this structure for this example.
 
-* **Create the topic an load messages:**
+* **Create the topic and load messages:**
 ```
 > kafkactl admin create topic temp-topic-test --partitions 1 --replicas 1
 Successfully created topic temp-topic-test
@@ -194,7 +194,7 @@ echo '{"datacenter": "miami", "env": "prod", "host": {"name": "server05.example.
 
 * **Use Commas to combine Multiple Fields:**
 ```
-> kafkactl -C orion-m7 logs --follow --tail 5 temp-topic-test --json-filter 'host.name,..#[datacenter==miami].message,nested.#[key1%"server02*"]'
+> kafkactl logs --follow --tail 5 temp-topic-test --json-filter 'host.name,..#[datacenter==miami].message,nested.#[key1%"server02*"]'
 [server01.example.com  ]
 
 [server02.example.com  {"key1": "server02 nested value 1"}]
