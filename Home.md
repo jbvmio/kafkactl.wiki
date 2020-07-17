@@ -124,4 +124,4 @@ Cluster: (Kafka: v1.1)
 - [Producing](https://github.com/jbvmio/kafkactl/wiki/Producing)
 - [Topics](https://github.com/jbvmio/kafkactl/wiki/Topics)
 - [Topic Rebalance](https://github.com/jbvmio/kafkactl/wiki/TopicRebalance)
-
+- [JSON Filter](https://github.com/jbvmio/kafkactl/wiki/JSONFilter)
